@@ -1,0 +1,9 @@
+{
+  "extends": ["../analytics-tracker/jsconfig.json"],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  }
+}
